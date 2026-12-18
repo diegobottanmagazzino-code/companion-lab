@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0f14">
+<title>Companion Lab — All Rounder</title>
+<meta name="claude:search" content="Strumento da banco per un laboratorio di biologia cellulare e molecolare: calcolatori di soluzioni, diluizioni seriali, master mix, conta e semina cellulare, TCID50, formulario interattivo. Disegna il layout di piastre e multiwell e ne ricava volumi e mix, interpola curve standard BCA, ELISA 4PL e qPCR 2^-ddCt. Tiene una cronostoria di ogni calcolo, riapribile, con libreria di reagenti e buffer modificabili. Bilingue italiano e inglese, interfaccia scura o chiara, modalita bancone a caratteri grandi. Simile a Lab Tools Pro, BenchBuddy o un foglio di calcolo da laboratorio, ma con i passaggi di ogni numero in chiaro.">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="boot" class="boot"><div class="boot-mark"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3.5h5"/><path d="M10.5 3.5v5.3L5.2 18.2A1.6 1.6 0 0 0 6.6 20.5h10.8a1.6 1.6 0 0 0 1.4-2.3L13.5 8.8V3.5"/><path d="M7.6 14h8.8"/></svg></div><div class="boot-txt">Companion Lab</div></div>
+
+<div id="shell" class="shell" hidden>
+  <aside class="side" id="side">
+    <div class="side-head">
+      <div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3.5h5"/><path d="M10.5 3.5v5.3L5.2 18.2A1.6 1.6 0 0 0 6.6 20.5h10.8a1.6 1.6 0 0 0 1.4-2.3L13.5 8.8V3.5"/><path d="M7.6 14h8.8"/></svg></div>
+      <div class="mark-txt"><strong>Companion Lab</strong><span id="side-sub">All Rounder</span></div>
+      <button class="icon-btn side-close" id="side-close" aria-label="Chiudi"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <button class="side-link" id="btn-settings"><span class="gl" data-ico="settings"></span><span data-i18n="nav.settings">Impostazioni</span></button>
+      <div class="lang-sw" role="group" aria-label="Lingua">
+        <button data-lang="it" class="on">IT</button><button data-lang="en">EN</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn only-mobile" id="side-open" aria-label="Menu" data-ico="menu"></button>
+      <div class="crumb"><span id="crumb-mod">—</span></div>
+      <div class="top-tools">
+        <div class="omni">
+          <span class="omni-ico" data-ico="search"></span><input id="omni" type="search" placeholder="Cerca…" autocomplete="off" spellcheck="false">
+          <div class="omni-res" id="omni-res" hidden></div>
+        </div>
+        <button class="icon-btn" id="btn-bench" title="Modalità bancone" data-ico="bench"></button>
+        <button class="icon-btn" id="btn-theme" title="Tema" data-ico="theme"></button>
+        <button class="icon-btn" id="btn-history" title="Cronostoria" data-ico="history"></button>
+      </div>
+    </header>
+    <main class="view" id="view"></main>
+  </div>
+
+  <div class="tabbar only-mobile" id="tabbar"></div>
+</div>
+
+<div class="sheet-wrap" id="sheet-wrap" hidden><div class="sheet" id="sheet"></div></div>
+<div class="toasts" id="toasts"></div>
+<div class="bench-overlay" id="bench" hidden></div>
+
+<script src="js/core.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/units.js"></script>
+<script src="js/mathlib.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/history.js"></script>
+<script src="js/formulas.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/design.js"></script>
+<script src="js/quant.js"></script>
+<script src="js/extra.js"></script>
+<script src="js/bench2.js"></script>
+<script src="js/planner.js"></script>
+<script src="js/qc.js"></script>
+<script src="js/datalab.js"></script>
+<script src="js/smart.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/library.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "Companion Lab — All Rounder",
+  "short_name": "Companion Lab",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101211",
+  "theme_color": "#101211",
+  "description": "Calcoli, design sperimentale e quantifiche per il laboratorio di biologia cellulare e molecolare."
+}
