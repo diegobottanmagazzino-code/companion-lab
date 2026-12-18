@@ -585,3 +585,6 @@ table.tb a{white-space:nowrap}
 .dn-wrap{border:1px dashed var(--line);border-radius:12px;padding:6px;margin-top:6px;overflow:auto;background:var(--surface-2)}
 .dn-wrap canvas{max-width:100%;height:auto;display:block;cursor:crosshair;touch-action:none}
 .sa-test{font-size:1.4rem;font-weight:720;letter-spacing:-.02em;color:var(--h)}.sa-post{font-weight:600;margin:4px 0 8px}
+.bk-banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;margin-bottom:16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--amber) 45%,var(--line));background:var(--amber-soft)}
+.bk-t{flex:1;min-width:200px;display:flex;flex-direction:column;gap:2px}.bk-t span{font-size:.82rem;color:var(--ink-2)}
+.bk-set{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
